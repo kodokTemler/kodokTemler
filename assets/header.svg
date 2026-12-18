@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="kodokTemler header">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="50%" stop-color="#161B22"/>
+      <stop offset="100%" stop-color="#0A2A2F"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F7FF" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#00F7FF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#00F7FF" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F7FF" stop-opacity="0.05"/>
+      <stop offset="50%" stop-color="#00F7FF" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#00F7FF" stop-opacity="0.05"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .title { font: 700 64px 'Segoe UI', Ubuntu, Arial, sans-serif; fill: #FFFFFF; letter-spacing: 1px; }
+      .desc { font: 500 24px 'Segoe UI', Ubuntu, Arial, sans-serif; fill: #9FEFF3; }
+      .dot { fill: #00F7FF; opacity: 0.7; }
+      @keyframes float1 { 0%,100% { transform: translateX(0px); } 50% { transform: translateX(-40px); } }
+      @keyframes float2 { 0%,100% { transform: translateX(0px); } 50% { transform: translateX(35px); } }
+      @keyframes pulse { 0%,100% { opacity: 0.25; } 50% { opacity: 0.8; } }
+      .w1 { animation: float1 8s ease-in-out infinite; }
+      .w2 { animation: float2 10s ease-in-out infinite; }
+      .p1 { animation: pulse 3s ease-in-out infinite; }
+      .p2 { animation: pulse 4s ease-in-out infinite 1s; }
+      .p3 { animation: pulse 5s ease-in-out infinite 0.5s; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="260" fill="url(#bg)"/>
+  <circle class="dot p1" cx="90" cy="50" r="2.5"/>
+  <circle class="dot p2" cx="220" cy="90" r="2"/>
+  <circle class="dot p3" cx="980" cy="60" r="2.5"/>
+  <circle class="dot p1" cx="1100" cy="110" r="2"/>
+  <circle class="dot p2" cx="600" cy="35" r="1.8"/>
+  <circle class="dot p3" cx="430" cy="70" r="1.5"/>
+  <circle class="dot p1" cx="760" cy="95" r="1.8"/>
+
+  <g class="w2">
+    <path d="M0,185 C150,150 300,220 450,185 C600,150 750,220 900,185 C1050,150 1150,200 1200,185 L1200,260 L0,260 Z" fill="url(#wave2)"/>
+  </g>
+  <g class="w1">
+    <path d="M0,210 C120,180 260,240 420,205 C580,170 720,240 880,205 C1040,170 1120,225 1200,210 L1200,260 L0,260 Z" fill="url(#wave1)"/>
+  </g>
+  <path d="M0,232 C140,210 280,255 440,228 C600,201 760,255 920,228 C1040,208 1140,242 1200,232" fill="none" stroke="#00F7FF" stroke-width="2" stroke-opacity="0.55"/>
+
+  <text class="title" x="600" y="108" text-anchor="middle" filter="url(#glow)">kodokTemler</text>
+  <text class="desc" x="600" y="148" text-anchor="middle">Pelajar &amp; Developer  |  Web  |  Mobile  |  Python</text>
+</svg>
