@@ -38,14 +38,15 @@
 
 ## Statistik GitHub
 <div align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=kodokTemler&theme=transparent&hide_border=true&ring=00F7FF&fire=00F7FF&currStreakLabel=00F7FF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA" alt="streak stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kodokTemler&show_icons=true&theme=transparent&hide_border=true&title_color=00F7FF&icon_color=00F7FF&text_color=FFFFFF" alt="github stats" />
+  <img height="180" src="https://streak-stats.demolab.com?user=kodokTemler&theme=transparent&hide_border=true&ring=00F7FF&fire=00F7FF&currStreakLabel=00F7FF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA" alt="streak stats" />
 </div>
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kodokTemler&layout=compact&theme=transparent&hide_border=true&title_color=00F7FF&text_color=FFFFFF" alt="top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kodokTemler&theme=github_dark" alt="profile details" width="95%" />
 </div>
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kodokTemler&bg_color=0D1117&color=00F7FF&line=00F7FF&point=FFFFFF&area=true&hide_border=true" alt="activity graph" width="95%" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kodokTemler&theme=github_dark" alt="stats" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kodokTemler&theme=github_dark" alt="top languages by repo" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kodokTemler&theme=github_dark" alt="top languages by commit" />
 </div>
 
 ## Kontribusi Snake
