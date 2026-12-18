@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,50:161B22,100:00F7FF&amp;height=220&amp;section=header&amp;text=kodokTemler&amp;fontSize=52&amp;fontColor=FFFFFF&amp;animation=twinkling&amp;fontAlignY=35&amp;desc=Pelajar%20%26%20Developer%20%7C%20Web%20%7C%20Mobile%20%7C%20Python&amp;descAlignY=55&amp;descSize=18" width="100%" alt="header" />
+  <img src="./assets/header.svg" width="100%" alt="kodokTemler header" />
 </div>
 
 <div align="center">
